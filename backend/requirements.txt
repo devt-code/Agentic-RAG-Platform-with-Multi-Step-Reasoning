@@ -1,0 +1,67 @@
+# FastAPI & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+python-dotenv==1.0.1
+
+# LLM Providers
+openai==1.58.1
+anthropic==0.40.0
+langchain==0.3.13
+langchain-openai==0.2.14
+langchain-anthropic==0.3.1
+langchain-community==0.3.13
+langchain-core==0.3.28
+langgraph==0.2.60
+
+# Embeddings & Vector Store
+pgvector==0.3.6
+sentence-transformers==3.3.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.0
+greenlet==3.1.1
+
+# Redis
+redis==5.2.1
+aioredis==2.0.1
+
+# Document Processing
+pypdf==5.1.0
+python-docx==1.1.2
+beautifulsoup4==4.12.3
+markdownify==0.14.1
+unstructured==0.16.11
+tiktoken==0.8.0
+
+# Web Search
+tavily-python==0.5.0
+
+# Graph RAG
+networkx==3.4.2
+neo4j==5.27.0
+spacy==3.8.3
+
+# Evaluation & Metrics
+ragas==0.2.8
+datasets==3.2.0
+rouge-score==0.1.2
+nltk==3.9.1
+
+# Fine-tuning
+torch==2.5.1
+transformers==4.47.1
+accelerate==1.2.1
+
+# Utilities
+pydantic==2.10.4
+pydantic-settings==2.7.0
+httpx==0.28.1
+numpy==2.2.1
+pandas==2.2.3
+tqdm==4.67.1
+loguru==0.7.3
+tenacity==9.0.0
